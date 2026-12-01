@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/telegram-qr-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/telegram_qr_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Telegram` `Bot` `JavaScript` `Node.js` `grammY` `QR Code` `Utility`
 
 ## 🚀 طريقة التشغيل
